@@ -1,4 +1,0 @@
-sample
-プッシュの確認
-Pullの確認
-fetchの確認
